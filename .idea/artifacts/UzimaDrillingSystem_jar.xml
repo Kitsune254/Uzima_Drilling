@@ -1,0 +1,9 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="UzimaDrillingSystem.jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/UzimaDrillingSystem_jar</output-path>
+    <root id="archive" name="UzimaDrillingSystem.jar">
+      <element id="module-output" name="UzimaDrillingSystem" />
+      <element id="extracted-dir" path="$PROJECT_DIR$/lib/mysql-connector-j-9.5.0.jar" path-in-jar="/" />
+    </root>
+  </artifact>
+</component>
